@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>app.remic</string>
+<key>CFBundleName</key><string>reMic</string>
+<key>CFBundleDisplayName</key><string>reMic</string>
+<key>CFBundleExecutable</key><string>reMic</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.4</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>reMic blends your voice with your app audio so voice assistants hear both.</string>
+<key>NSAudioCaptureUsageDescription</key><string>reMic captures the sound of the apps you choose and passes it to the reMic microphone.</string>
+</dict></plist>
